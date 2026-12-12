@@ -16,7 +16,7 @@ function render(lang) {
   const locale = t('', 'en/');
   const items = panels(t);
   const titles = [title,config.collection,config.projects];
-  const descriptions = [t('Акустичні панелі з дерева, фетру й текстилю. Дослідіть фактури та послухайте, як змінюється відлуння.', 'Acoustic wood, felt and textile panels. Explore our finishes and hear the difference.'),t('Виберіть серію, відтінок і розрахуйте кількість та ціну панелей для вашої стіни.','Choose a finish and calculate the panel layout and cost for your wall.'), t('Три історії про акустику квартири, кав’ярні й робочого кабінету.', 'Three acoustic studies for an apartment, café and office.')];
+  const descriptions = [t('Акустичні панелі з дерева, фетру й текстилю. Дослідіть фактури та послухайте, як змінюється відлуння.', 'Acoustic wood, felt and textile panels. Explore our finishes and hear the difference.'),t('Порівняйте звукопоглинання та ціни трьох серій, виберіть відтінок і розрахуйте вартість панелей для вашої стіни.','Compare sound absorption and prices across three series, choose a finish and estimate the cost for your wall.'), t('Три історії про акустику квартири, кав’ярні й робочого кабінету.', 'Three acoustic studies for an apartment, café and office.')];
   pages.forEach((page,i)=>{
     const file = i?page+'.html':'';
     const html = `<!doctype html>
@@ -34,8 +34,9 @@ function render(lang) {
   <link rel="alternate" hreflang="uk" href="${base+file}">
   <link rel="alternate" hreflang="en" href="${base+'en/'+file}">
   <link rel="icon" href="${path}icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="${path}style.css">
-  <script type="module" src="${path}app.js"></script>
+  <link rel="stylesheet" href="${path}style.css?v=2">${i===1?`\n  <link rel="stylesheet" href="${path}compare.css">`:''}
+  <link rel="stylesheet" href="${path}motion.css">
+  <script type="module" src="${path}app.js?v=2"></script>
 </head>
 <body id="top" class="${page}">
   <a href="#content" class="skip">${t('До змісту','Skip to content')}</a>

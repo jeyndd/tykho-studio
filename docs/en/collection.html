@@ -4,35 +4,108 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Collection — Tykho</title>
-  <meta name="description" content="Choose a finish and calculate the panel layout and cost for your wall.">
+  <meta name="description" content="Compare sound absorption and prices across three series, choose a finish and estimate the cost for your wall.">
   <meta name="theme-color" content="#f7f5ef">
   <meta property="og:title" content="Collection — Tykho">
-  <meta property="og:description" content="Choose a finish and calculate the panel layout and cost for your wall.">
+  <meta property="og:description" content="Compare sound absorption and prices across three series, choose a finish and estimate the cost for your wall.">
   <meta property="og:image" content="https://jeyndd.github.io/tykho-studio/assets/lounge.webp">
   <link rel="canonical" href="https://jeyndd.github.io/tykho-studio/en/collection.html">
   <link rel="alternate" hreflang="uk" href="https://jeyndd.github.io/tykho-studio/collection.html">
   <link rel="alternate" hreflang="en" href="https://jeyndd.github.io/tykho-studio/en/collection.html">
   <link rel="icon" href="../icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../style.css">
-  <script type="module" src="../app.js"></script>
+  <link rel="stylesheet" href="../style.css?v=2">
+  <link rel="stylesheet" href="../compare.css">
+  <link rel="stylesheet" href="../motion.css">
+  <script type="module" src="../app.js?v=2"></script>
 </head>
 <body id="top" class="collection">
   <a href="#content" class="skip">Skip to content</a>
   <header class="site-header wrap">
-      <a class="brand" href="./" aria-label="Tykho • Home"><svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><path d="M0 15h4v10H0zm6-6h4v22H6zm6-6h4v34h-4zm6-3h4v40h-4zm6 7h4v26h-4zm6 5h4v16h-4zm6 3h4v10h-4z"/></svg><span>tykho</span></a>
+      <a class="brand" href="./" aria-label="Tykho • Home"><svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><rect x="0" y="15" width="4" height="10"/><rect x="6" y="9" width="4" height="22"/><rect x="12" y="3" width="4" height="34"/><rect x="18" y="0" width="4" height="40"/><rect x="24" y="7" width="4" height="26"/><rect x="30" y="12" width="4" height="16"/><rect x="36" y="15" width="4" height="10"/></svg><span>tykho</span></a>
       <nav aria-label="Navigation"><a href="./" >Home</a><a href="collection.html" aria-current="page">Collection</a><a href="projects.html" >Projects</a><a href="./#studio" >Studio</a></nav>
       <div class="head-actions"><div class="languages"><a hreflang="uk" href="../collection.html" lang="uk" >UA</a><span>/</span><a hreflang="en" lang="en" href="./collection.html" aria-current="true">EN</a></div><button class="pill outline" data-open="brief">Start a project <svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></button><button class="menu-toggle" data-open="menu" aria-label="Menu"><svg aria-hidden="true" class="ico i-burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h22M1 16h22"/></svg></button></div>
     </header>
     <dialog id="menu" aria-label="Menu">
-      <div class="menu-head"><a class="brand" href="./" aria-label="Tykho • Home"><svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><path d="M0 15h4v10H0zm6-6h4v22H6zm6-6h4v34h-4zm6-3h4v40h-4zm6 7h4v26h-4zm6 5h4v16h-4zm6 3h4v10h-4z"/></svg><span>tykho</span></a><button class="circle close" data-close aria-label="Close"><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+      <div class="menu-head"><a class="brand" href="./" aria-label="Tykho • Home"><svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><rect x="0" y="15" width="4" height="10"/><rect x="6" y="9" width="4" height="22"/><rect x="12" y="3" width="4" height="34"/><rect x="18" y="0" width="4" height="40"/><rect x="24" y="7" width="4" height="26"/><rect x="30" y="12" width="4" height="16"/><rect x="36" y="15" width="4" height="10"/></svg><span>tykho</span></a><button class="circle close" data-close aria-label="Close"><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
       <nav><a href="./" >Home</a><a href="collection.html" aria-current="page">Collection</a><a href="projects.html" >Projects</a><a href="./#studio" >Studio</a></nav>
       <button class="pill" data-open="brief">Start a project <svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
     </dialog>
   <main id="content"><div class="wrap catalog" id="materials">
-    <div class="catalog-title"><h1>Collection<sup>(03)</sup></h1>
-      <nav class="series" aria-label="Collection"><a href="collection.html?series=linea" data-series="0" aria-current="true"><img src="../assets/linea-small.webp" alt="">Linea</a><a href="collection.html?series=onda" data-series="1" ><img src="../assets/onda-small.webp" alt="">Onda</a><a href="collection.html?series=modulo" data-series="2" ><img src="../assets/modulo-small.webp" alt="">Modulo</a></nav>
+    <div class="catalog-title">
+    <h1>Collection<sup>(03)</sup></h1>
+    <nav class="steps" aria-label="Selection steps">
+      <a href="#materials"><span>01</span>Material</a><a href="#finish"><span>02</span>Finish</a><a href="#estimate"><span>03</span>Estimate</a>
+    </nav>
+  </div>
+  <section class="comparison" aria-labelledby="compare-heading">
+    <div class="compare-head">
+      <div class="compare-label">
+        <h2 id="compare-heading">Sound absorption</h2>
+        <button class="help" data-open="absorption-info" aria-label="What do the percentages mean?">?</button>
+      </div>
+      <div class="bands" role="group" aria-label="Sound frequency">
+        <button data-hz="125" aria-pressed="false">Low<span>125 Hz</span></button><button data-hz="500" aria-pressed="true">Mid<span>500 Hz</span></button><button data-hz="2000" aria-pressed="false">High<span>2000 Hz</span></button>
+      </div>
     </div>
-    <section class="product">
+    <div class="samples"><a class="sample linea" data-series="0" href="collection.html?series=linea#finish" aria-current="true">
+        <div class="sample-art">
+          <img src="../assets/linea-small.webp" alt="">
+          <span class="pick-icon"><svg aria-hidden="true" class="ico i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 12.5 9 18 20.5 6.5"/></svg><svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+        </div>
+        <div class="sample-title"><h3>Linea</h3><span>Wood and felt</span></div>
+        <div class="reading"><strong>65%</strong><svg aria-hidden="true" class="meter" viewBox="0 0 100 40" preserveAspectRatio="none" style="--amount:65%">
+    <path id="wave-linea" d="M1 18.0v4.0M3 14.3v11.4M5 11.2v17.6M7 13.0v14.1M9 10.3v19.4M11 4.4v31.1M13 5.1v29.8M15 7.1v25.8M17 3.9v32.1M19 4.3v31.5M21 10.1v19.7M23 11.3v17.3M25 10.0v20.0M27 14.3v11.4M29 17.2v5.5M31 13.4v13.2M33 12.2v15.6M35 14.4v11.1M37 10.8v18.3M39 5.9v28.3M41 7.5v25.0M43 8.1v23.8M45 4.1v31.8M47 5.1v29.7M49 10.1v19.9M51 9.4v21.3M53 8.4v23.3M55 13.2v13.6M57 14.9v10.2M59 11.2v17.6M61 12.0v16.1M63 14.6v10.9M65 10.7v18.6M67 7.5v25.0M69 10.3v19.3M71 9.8v20.3M73 5.7v28.6M75 7.6v24.9M77 11.0v18.0M79 8.3v23.3M81 7.5v24.9M83 12.0v16.0M85 11.8v16.3M87 8.3v23.3M89 10.7v18.7M91 13.1v13.8M93 9.4v21.1M95 8.6v22.8M97 12.6v14.9M99 11.4v17.2" stroke-width="1" fill="none" stroke="currentColor"/>
+    <use href="#wave-linea"/>
+  </svg></div>
+        <div class="sample-foot">
+          <span>from 1,750 ₴/m²</span>
+          <span class="pick-text"><span class="pick">Select</span><span class="picked">Finishes</span><svg aria-hidden="true" class="ico i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v19M4.5 13.5 12 21l7.5-7.5"/></svg></span>
+        </div>
+      </a><a class="sample onda" data-series="1" href="collection.html?series=onda#finish" >
+        <div class="sample-art">
+          <img src="../assets/onda-small.webp" alt="">
+          <span class="pick-icon"><svg aria-hidden="true" class="ico i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 12.5 9 18 20.5 6.5"/></svg><svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+        </div>
+        <div class="sample-title"><h3>Onda</h3><span>Sculpted felt</span></div>
+        <div class="reading"><strong>85%</strong><svg aria-hidden="true" class="meter" viewBox="0 0 100 40" preserveAspectRatio="none" style="--amount:85%">
+    <path id="wave-onda" d="M1 18.0v4.0M3 14.3v11.4M5 11.2v17.6M7 13.0v14.1M9 10.3v19.4M11 4.4v31.1M13 5.1v29.8M15 7.1v25.8M17 3.9v32.1M19 4.3v31.5M21 10.1v19.7M23 11.3v17.3M25 10.0v20.0M27 14.3v11.4M29 17.2v5.5M31 13.4v13.2M33 12.2v15.6M35 14.4v11.1M37 10.8v18.3M39 5.9v28.3M41 7.5v25.0M43 8.1v23.8M45 4.1v31.8M47 5.1v29.7M49 10.1v19.9M51 9.4v21.3M53 8.4v23.3M55 13.2v13.6M57 14.9v10.2M59 11.2v17.6M61 12.0v16.1M63 14.6v10.9M65 10.7v18.6M67 7.5v25.0M69 10.3v19.3M71 9.8v20.3M73 5.7v28.6M75 7.6v24.9M77 11.0v18.0M79 8.3v23.3M81 7.5v24.9M83 12.0v16.0M85 11.8v16.3M87 8.3v23.3M89 10.7v18.7M91 13.1v13.8M93 9.4v21.1M95 8.6v22.8M97 12.6v14.9M99 11.4v17.2" stroke-width="1" fill="none" stroke="currentColor"/>
+    <use href="#wave-onda"/>
+  </svg></div>
+        <div class="sample-foot">
+          <span>from 2,167 ₴/m²</span>
+          <span class="pick-text"><span class="pick">Select</span><span class="picked">Finishes</span><svg aria-hidden="true" class="ico i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v19M4.5 13.5 12 21l7.5-7.5"/></svg></span>
+        </div>
+      </a><a class="sample modulo" data-series="2" href="collection.html?series=modulo#finish" >
+        <div class="sample-art">
+          <img src="../assets/modulo-small.webp" alt="">
+          <span class="pick-icon"><svg aria-hidden="true" class="ico i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 12.5 9 18 20.5 6.5"/></svg><svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+        </div>
+        <div class="sample-title"><h3>Modulo</h3><span>Linen fabric</span></div>
+        <div class="reading"><strong>75%</strong><svg aria-hidden="true" class="meter" viewBox="0 0 100 40" preserveAspectRatio="none" style="--amount:75%">
+    <path id="wave-modulo" d="M1 18.0v4.0M3 14.3v11.4M5 11.2v17.6M7 13.0v14.1M9 10.3v19.4M11 4.4v31.1M13 5.1v29.8M15 7.1v25.8M17 3.9v32.1M19 4.3v31.5M21 10.1v19.7M23 11.3v17.3M25 10.0v20.0M27 14.3v11.4M29 17.2v5.5M31 13.4v13.2M33 12.2v15.6M35 14.4v11.1M37 10.8v18.3M39 5.9v28.3M41 7.5v25.0M43 8.1v23.8M45 4.1v31.8M47 5.1v29.7M49 10.1v19.9M51 9.4v21.3M53 8.4v23.3M55 13.2v13.6M57 14.9v10.2M59 11.2v17.6M61 12.0v16.1M63 14.6v10.9M65 10.7v18.6M67 7.5v25.0M69 10.3v19.3M71 9.8v20.3M73 5.7v28.6M75 7.6v24.9M77 11.0v18.0M79 8.3v23.3M81 7.5v24.9M83 12.0v16.0M85 11.8v16.3M87 8.3v23.3M89 10.7v18.7M91 13.1v13.8M93 9.4v21.1M95 8.6v22.8M97 12.6v14.9M99 11.4v17.2" stroke-width="1" fill="none" stroke="currentColor"/>
+    <use href="#wave-modulo"/>
+  </svg></div>
+        <div class="sample-foot">
+          <span>from 2,667 ₴/m²</span>
+          <span class="pick-text"><span class="pick">Select</span><span class="picked">Finishes</span><svg aria-hidden="true" class="ico i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v19M4.5 13.5 12 21l7.5-7.5"/></svg></span>
+        </div>
+      </a></div>
+    <p class="acoustic-note">Illustrative values. Each percentage shows the share of incident sound energy absorbed at the chosen frequency.</p>
+    <div class="visually-hidden" id="band-results" aria-live="polite" aria-atomic="true"></div>
+  </section>
+  <dialog id="absorption-info" class="panel" aria-labelledby="percentage-title">
+    <button class="circle close" data-close aria-label="Close"><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div class="eyebrow">Sound absorption</div>
+    <h2 id="percentage-title">What do the percentages mean?</h2>
+    <p>In this example, Onda absorbs 85 out of 100 units of sound energy reaching its surface at 500 Hz. This number alone cannot tell you how much quieter the room will be.</p>
+    <p>Switch frequencies to compare how the materials respond to low, mid and high tones. All values are made up for this demo. These panels have not been lab tested.</p>
+    <a target="_blank" rel="noopener" class="text-link" href="https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx">About absorption · ASHRAE<svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </dialog>
+    <section id="finish" aria-labelledby="product-name" tabindex="-1">
+      <div class="step-row"><div class="eyebrow">02 / Choose a finish</div>
+        <a class="back-step" href="#materials">Change material<svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a>
+      </div>
+      <div class="product">
       <div class="viewer">
         <button class="zoom" data-open="zoom" aria-label="Enlarge image">
           <img id="texture" src="../assets/linea.webp" alt="Slatted panels" fetchpriority="high">
@@ -44,39 +117,53 @@
       <div class="product-data">
         <div id="product-type" class="eyebrow"></div>
         <h2 id="product-name" aria-live="polite"></h2>
+        <div class="finish"><span>Finish <b id="shade"></b></span>
+          <div id="swatches" role="group" aria-label="Finish"></div>
+        </div>
+        <div class="product-actions"><span><strong id="unit-price"></strong> / panel<span id="sqm-price"></span></span><a class="pill" href="#estimate">Estimate cost<svg aria-hidden="true" class="ico i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v19M4.5 13.5 12 21l7.5-7.5"/></svg></a></div>
         <p id="product-description"></p>
         <dl>
           <div><dt>Material</dt><dd id="material"></dd></div>
           <div><dt>Dimensions</dt><dd id="dimensions"></dd></div>
+          <div><dt>Absorption · demo</dt><dd><a class="back-step" href="#materials"><span id="product-rate"></span><svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a></dd></div>
         </dl>
-        <div class="finish"><span>Finish <b id="shade"></b></span><div id="swatches"></div></div>
-        <div class="product-actions"><span><strong id="unit-price"></strong> / panel</span><a class="pill" href="#estimate">Estimate cost<svg aria-hidden="true" class="ico i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v19M4.5 13.5 12 21l7.5-7.5"/></svg></a></div>
+      </div>
       </div>
     </section>
     <section class="estimate padded" id="estimate">
-      <div class="estimate-head"><div class="eyebrow">Calculator</div><h2>Your <em>wall</em></h2></div>
+      <div class="estimate-head">
+        <div class="step-row"><div class="eyebrow">03 / Estimate</div>
+          <a class="back-step" href="#finish">Change finish<svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a>
+        </div>
+        <h2>Your <em>wall</em></h2>
+        <p>Enter your wall dimensions to see the panel layout and cost.</p>
+      </div>
       <div class="calculator">
         <div class="inputs"><div class="fields">
           <label>Width, cm<input type="number" id="width" min="10" max="2000" step="1" required inputmode="numeric" value="360"></label><label>Height, cm<input type="number" id="height" min="10" max="2000" step="1" required inputmode="numeric" value="260"></label>
         </div>
         <p class="error" hidden>Enter whole numbers from 10 to 2,000 cm.</p>
-        <div class="layout"><div id="wall"></div></div>
+        <div class="layout" aria-hidden="true"><div id="wall"></div></div>
         <div class="summary" aria-live="polite"><span id="count"></span><strong id="total"></strong></div>
         <p class="note">Whole panels in vertical columns. This estimate excludes offcut reuse, installation and delivery.</p></div>
-        <div class="result"><a href="#materials" class="result-info"><img alt="" id="chosen-img"><span><small>Your selection</small><span id="chosen"></span></span><svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a>
+        <div class="result"><a href="#materials" class="result-info"><img alt="" id="chosen-img"><span><small>Change material</small><span id="chosen"></span></span><svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a>
+        <div class="invoice" role="group" aria-label="Compare costs">
+          <div class="invoice-title">Cost for your wall<span id="area"></span></div>
+          <button data-cost="0"><span class="radio"></span><span>Linea<small></small></span><span class="qty"></span><strong></strong></button><button data-cost="1"><span class="radio"></span><span>Onda<small></small></span><span class="qty"></span><strong></strong></button><button data-cost="2"><span class="radio"></span><span>Modulo<small></small></span><span class="qty"></span><strong></strong></button>
+        </div>
         <button class="pill" data-open="brief">Create brief <svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
         <button class="text-link share">Copy link<svg aria-hidden="true" class="ico i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 8h12v14H8zM5 16H3V2h12v3"/></svg></button><output class="notice" id="share-notice"></output></div>
       </div>
     </section>
   </div>
   <dialog id="zoom" aria-label="Image preview"><button class="circle close" data-close aria-label="Close"><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg></button><img alt=""></dialog>
-  <script type="application/json" id="panel-data">[{"id":"linea","name":"Linea","room":"lounge","width":60,"height":280,"depth":22,"type":"Slatted panels","material":"Walnut veneer and acoustic felt","finishes":[["walnut","Walnut",3180],["oak","Light oak",2940],["ash","Black ash",3360]],"description":"Slim veneer slats give the wall a steady rhythm. The gaps expose a dense felt backing that absorbs sound.","alt":"Walnut slats behind a burnt orange lounge chair and chrome floor lamp","project":"Podil apartment","location":"Kyiv","kind":"Residential","area":"12","year":2026,"task":"In this tall living room with oak floors, the music lingered through every pause.","solution":"We lined the wall behind the listening chair with Linea slats on black felt. We left a recess for the curtain and matched the spacing of the slats to the oak floorboards."},{"id":"onda","name":"Onda","room":"cafe","width":60,"height":120,"depth":45,"type":"Felt panels","material":"Moulded PET felt","finishes":[["olive","Olive",1620],["clay","Terracotta",1620],["graphite","Graphite",1560]],"description":"Deep folds of moulded felt soften the light. The textured surface helps quiet the hum of conversation in open spaces.","alt":"Fluted olive felt behind a café table near the window","project":"Misto café","location":"Lviv","kind":"Hospitality","area":"18","year":2025,"task":"In the narrow café, conversations at neighbouring tables blended into a single hum above the stone floor.","solution":"A continuous run of Onda panels follows the banquette. The soft surface behind guests absorbs reflected sound, while the olive felt picks up the colour of the leather seats."},{"id":"modulo","name":"Modulo","room":"atelier","width":80,"height":60,"depth":40,"type":"Textile panels","material":"Linen over a fibre core","finishes":[["sand","Sand",1280],["pearl","Pearl",1280],["cocoa","Cocoa",1390]],"description":"Combine linen-covered modules across a wall. The fibre core behind the weave softens reflections during conversations and video calls.","alt":"Light linen modules behind a wooden desk in a home office","project":"Architect’s study","location":"Odesa","kind":"Workspace","area":"8","year":2025,"task":"At the desk by the large window, a speaker could hear their own voice bouncing off the wall during calls.","solution":"We arranged upholstered panels around the desk at seated height. The offset seams trace the changing shadows, and warm linen balances the dark oak of the desk."}]</script></main>
+  <script type="application/json" id="panel-data">[{"id":"linea","name":"Linea","room":"lounge","width":60,"height":280,"depth":22,"surface":"Wood and felt","absorption":{"125":20,"500":65,"2000":75},"type":"Slatted panels","material":"Walnut veneer and acoustic felt","finishes":[["walnut","Walnut",3180],["oak","Light oak",2940],["ash","Black ash",3360]],"description":"Slim veneer slats give the wall a steady rhythm. The gaps expose a dense felt backing that absorbs sound.","alt":"Walnut slats behind a burnt orange lounge chair and chrome floor lamp","project":"Podil apartment","location":"Kyiv","kind":"Residential","area":"12","year":2026,"task":"In this tall living room with oak floors, the music lingered through every pause.","solution":"We lined the wall behind the listening chair with Linea slats on black felt. We left a recess for the curtain and matched the spacing of the slats to the oak floorboards."},{"id":"onda","name":"Onda","room":"cafe","width":60,"height":120,"depth":45,"surface":"Sculpted felt","absorption":{"125":35,"500":85,"2000":90},"type":"Felt panels","material":"Moulded PET felt","finishes":[["olive","Olive",1620],["clay","Terracotta",1620],["graphite","Graphite",1560]],"description":"Deep folds of moulded felt soften the light. The textured surface helps quiet the hum of conversation in open spaces.","alt":"Fluted olive felt behind a café table near the window","project":"Misto café","location":"Lviv","kind":"Hospitality","area":"18","year":2025,"task":"In the narrow café, conversations at neighbouring tables blended into a single hum above the stone floor.","solution":"A continuous run of Onda panels follows the banquette. The soft surface behind guests absorbs reflected sound, while the olive felt picks up the colour of the leather seats."},{"id":"modulo","name":"Modulo","room":"atelier","width":80,"height":60,"depth":40,"surface":"Linen fabric","absorption":{"125":30,"500":75,"2000":95},"type":"Textile panels","material":"Linen over a fibre core","finishes":[["sand","Sand",1280],["pearl","Pearl",1280],["cocoa","Cocoa",1390]],"description":"Combine linen-covered modules across a wall. The fibre core behind the weave softens reflections during conversations and video calls.","alt":"Light linen modules behind a wooden desk in a home office","project":"Architect’s study","location":"Odesa","kind":"Workspace","area":"8","year":2025,"task":"At the desk by the large window, a speaker could hear their own voice bouncing off the wall during calls.","solution":"We arranged upholstered panels around the desk at seated height. The offset seams trace the changing shadows, and warm linen balances the dark oak of the desk."}]</script></main>
   <footer><div class="wrap">
       <div class="footer-cta">
         <h2>Find your <em>quiet.</em></h2>
         <button class="pill" data-open="brief">Start a project <svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
       </div>
-      <div class="footer-nav"><a class="brand" href="./" aria-label="Tykho • Home"><svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><path d="M0 15h4v10H0zm6-6h4v22H6zm6-6h4v34h-4zm6-3h4v40h-4zm6 7h4v26h-4zm6 5h4v16h-4zm6 3h4v10h-4z"/></svg><span>tykho</span></a><nav><a href="./" >Home</a><a href="collection.html" aria-current="page">Collection</a><a href="projects.html" >Projects</a><a href="./#studio" >Studio</a></nav><a class="circle" href="#top" aria-label="Back to top"><svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a></div>
+      <div class="footer-nav"><a class="brand" href="./" aria-label="Tykho • Home"><svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><rect x="0" y="15" width="4" height="10"/><rect x="6" y="9" width="4" height="22"/><rect x="12" y="3" width="4" height="34"/><rect x="18" y="0" width="4" height="40"/><rect x="24" y="7" width="4" height="26"/><rect x="30" y="12" width="4" height="16"/><rect x="36" y="15" width="4" height="10"/></svg><span>tykho</span></a><nav><a href="./" >Home</a><a href="collection.html" aria-current="page">Collection</a><a href="projects.html" >Projects</a><a href="./#studio" >Studio</a></nav><a class="circle" href="#top" aria-label="Back to top"><svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a></div>
       <div class="fineprint"><span>© Tykho Studio 2026</span><span>Portfolio concept · Illustrative interiors and pricing</span></div>
     </div></footer>
   <dialog id="sound" class="panel" aria-labelledby="sound-title">

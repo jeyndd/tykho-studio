@@ -4,7 +4,7 @@ export default function landing({ t, title, pic, icon, crumb, listen, about, hea
     <div class="wrap hero-inner">
       <div class="intro">
         ${crumb(title)}
-        <h1>${t('Тиша, що<br><em>має форму.</em>','The shape<br><em>of silence.</em>')}</h1>
+        <h1><span>${t('Тиша, що','The shape')}</span><br><em>${t('має форму.','of silence.')}</em></h1>
         <p>${t('Створюємо акустичні панелі з дерева, фетру<br class="wide"> й текстилю для затишних інтер’єрів.','We craft acoustic panels from wood, felt and<br class="wide"> textiles for spaces that feel like home.')}</p>
         <div class="hero-actions"><a class="pill" href="collection.html">${t('Дивитися колекцію','Explore collection')}${icon('ne')}</a>${listen}</div>
       </div>
@@ -43,7 +43,7 @@ export default function landing({ t, title, pic, icon, crumb, listen, about, hea
     <button class="wave" data-open="sound" aria-label="${heard}"><canvas aria-hidden="true"></canvas></button>
   </section>
   <section class="home-collection wrap padded">
-    <div class="section-head"><h2>${collection}<sup>(03)</sup></h2><a class="text-link" href="collection.html">${t('Усі панелі','All panels')}${icon('ne')}</a></div>
+    <div class="section-head"><h2>${collection}<sup>(03)</sup></h2><a class="text-link" href="collection.html">${t('Порівняти панелі','Compare panels')}${icon('ne')}</a></div>
     <div class="triptych">${items.map((p,i)=>`
       <a href="${link(p)}">
         <div class="crop"><img loading="lazy" src="${pic(p.id)}" alt="${p.type}"><span class="pic-num">0${i+1}</span></div>

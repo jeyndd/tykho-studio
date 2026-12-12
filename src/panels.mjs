@@ -1,8 +1,11 @@
-// Dimensions in centimetres. Prices are illustrative, per whole panel.
+// Sizes in cm (depth in mm). Prices per panel and absorption % at each
+// frequency are illustrative values for the fictional studio, not test data.
 export function panels(t) {
   return [
     {
       id: 'linea', name: 'Linea', room: 'lounge', width: 60, height: 280, depth: 22,
+      surface: t('Дерево та фетр','Wood and felt'),
+      absorption: {125: 20, 500: 65, 2000: 75},
       type: t('Рейкові панелі', 'Slatted panels'),
       material: t('Шпон горіха й акустичний фетр', 'Walnut veneer and acoustic felt'),
       finishes: [
@@ -19,6 +22,8 @@ export function panels(t) {
     },
     {
       id: 'onda', name: 'Onda', room: 'cafe', width: 60, height: 120, depth: 45,
+      surface: t('Рельєфний фетр','Sculpted felt'),
+      absorption: {125: 35, 500: 85, 2000: 90},
       type: t('Фетрові панелі', 'Felt panels'),
       material: t('Формований ПЕТ-фетр', 'Moulded PET felt'),
       finishes: [
@@ -35,6 +40,8 @@ export function panels(t) {
     },
     {
       id: 'modulo', name: 'Modulo', room: 'atelier', width: 80, height: 60, depth: 40,
+      surface: t('Лляна тканина','Linen fabric'),
+      absorption: {125: 30, 500: 75, 2000: 95},
       type: t('Текстильні панелі', 'Textile panels'),
       material: t('Лляна тканина та волокниста основа', 'Linen over a fibre core'),
       finishes: [

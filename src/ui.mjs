@@ -3,6 +3,7 @@ function ui(lang) {
   const path=t('','../');
   const icons = {
     ne: 'M5 19 19 5M6 5h13v13',
+    check: 'M3.5 12.5 9 18 20.5 6.5',
     next: 'M2.5 12h19M14 4.5l7.5 7.5-7.5 7.5',
     prev: 'M21.5 12h-19M10 4.5 2.5 12l7.5 7.5',
     down: 'M12 2v19M4.5 13.5 12 21l7.5-7.5',
@@ -18,7 +19,7 @@ function ui(lang) {
     expand: 'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6'
   };
   const icon = key => `<svg aria-hidden="true" class="ico i-${key}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="${icons[key]}"/></svg>`;
-  const mark = '<svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><path d="M0 15h4v10H0zm6-6h4v22H6zm6-6h4v34h-4zm6-3h4v40h-4zm6 7h4v26h-4zm6 5h4v16h-4zm6 3h4v10h-4z"/></svg>';
+  const mark = `<svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor">${[10,22,34,40,26,16,10].map((h,i)=>`<rect x="${i*6}" y="${(40-h)/2}" width="4" height="${h}"/>`).join('')}</svg>`;
   const pic = (name, small=false) => `${path}assets/${name}${small?'-small':''}.webp`;
   const home = t('Головна','Home');
   const collection = t('Колекція','Collection');
@@ -33,7 +34,7 @@ function ui(lang) {
   const closeBtn = `<button class="circle close" data-close aria-label="${t('Закрити','Close')}">${icon('cross')}</button>`;
   const listen = `<button class="listen" data-open="sound"><span class="circle">${icon('sound')}</span>${heard}</button>`;
   const brand = `<a class="brand" href="./" aria-label="Tykho • ${home}">${mark}<span>tykho</span></a>`;
-  const link = p => `collection.html?series=${p.id}`;
+  const link = p => `collection.html?series=${p.id}#finish`;
   const pages=['index','collection','projects'];
   function nav(page) {
     return [[home,'./'],[collection,'collection.html'],[projects,'projects.html'],[about,page===0?'#studio':'./#studio']].map(([name,url],i) =>

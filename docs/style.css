@@ -122,8 +122,8 @@ small {display:block;font-size:10px;color:var(--muted);margin-bottom:6px}
 .hero {position:relative;isolation:isolate;background:#1c120d;color:#fffaf2;overflow:hidden}
 .scenes,.scene,.hero:after {position:absolute;inset:0}
 .scenes {z-index:-2}
-.scene {object-position:60% 50%;opacity:0;transition:opacity .8s ease,transform 1.5s cubic-bezier(.25,.45,.35,1);transform:scale(1.035)}
-.scene.current {opacity:1;transform:scale(1)}
+.scene {object-position:60% 50%;opacity:0}
+.scene.current {opacity:1}
 .hero:after {content:"";z-index:-1;background:linear-gradient(0deg,#100903b8 0%,transparent 21%,transparent 78%,#100903a3),linear-gradient(90deg,#120b07a6, #130b0640 42%,transparent 70%)}
 .hero-inner {min-height:max(720px,100svh);position:relative;display:flex;align-items:center;padding-block:calc(var(--head) + 40px) 148px}
 .intro {padding-top:6px}
@@ -184,11 +184,7 @@ footer {background:#211e19;color:var(--paper)}
 .fineprint {padding:22px 0 32px;color:#c3bdb4;font-size:12px}
 /* Collection */
 .catalog-title,.project-heading {margin:clamp(42px,4vw,80px) 0;gap:24px;align-items:flex-end;flex-wrap:wrap}
-.series,.series a,.mode,.modes,.finish,#swatches,.product-actions,.result-info,.summary,.case-mat,.project-heading nav,.project-heading nav a {display:flex;align-items:center}
-.series {gap:12px}
-.series a {font-size:14px;font-weight:650;border:1px solid var(--rule);padding:6px 18px 6px 6px;border-radius:60px;gap:10px;transition:border-color .3s}
-.series a[aria-current] {border-color:var(--ink)}
-.series img {width:36px;height:36px;border-radius:50%}
+.mode,.modes,.finish,#swatches,.product-actions,.result-info,.summary,.case-mat,.project-heading nav,.project-heading nav a {display:flex;align-items:center}
 .product {display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:7%;margin-bottom:8vw}
 .viewer {height:clamp(540px,45vw,820px);position:relative;overflow:hidden;background:#ddd5c6}
 .viewer .zoom {width:100%;height:100%;cursor:zoom-in;display:block}
@@ -204,15 +200,9 @@ footer {background:#211e19;color:var(--paper)}
 .product-data h2,.estimate-head h2 {margin-top:18px}
 .product-data p {margin-top:14px;color:var(--muted);font-size:clamp(16px,1.2vw,22px)}
 .product-data dl {margin-top:26px}
-.product-data dl>div,.finish {display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--rule);padding:16px 0;font-size:14px}
+.product-data dl>div {display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--rule);padding:16px 0;font-size:14px}
 .product-data dd {text-align:right;font-weight:650}
-.product-data dt,.finish span {color:var(--muted)}
-.finish b {color:var(--ink);margin-left:8px;font-weight:650}
-#swatches {gap:14px}
-#swatches button {position:relative;width:34px;height:34px}
-#swatches button:after {content:"";position:absolute;inset:-4px;border:1px solid transparent;border-radius:50%}
-#swatches button[aria-pressed=true]:after {border-color:var(--ink)}
-#swatches img {border-radius:50%}
+.product-data dt {color:var(--muted)}
 .product-actions {gap:20px;flex-wrap:wrap;margin-top:22px;justify-content:space-between}
 .product-actions>span {font-size:14px;color:var(--muted)}
 .product-actions strong,.summary strong {font-size:clamp(24px,2vw,40px);letter-spacing:-.04em;color:var(--ink);font-weight:600}
@@ -226,9 +216,7 @@ footer {background:#211e19;color:var(--paper)}
 label {display:block;font-size:14px;font-weight:600}
 input,select,textarea {display:block;margin-top:8px;border-radius:6px;width:100%;padding:14px;background:transparent;border:1px solid #211a113b;font-size:16px;resize:vertical}
 select {background:var(--paper)}
-.layout {margin-top:20px;display:grid;place-items:center;height:215px;background:#eae5da;container-type:size}
-#wall {height:min(78cqh,82cqw / var(--ratio));width:min(82cqw,78cqh * var(--ratio));background:var(--texture) 0 0/var(--size);position:relative;box-shadow:0 3px 7px #211a1130;min-width:1px;min-height:1px}
-#wall:after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff9 1px,transparent 1px),linear-gradient(#fff9 1px,transparent 1px);background-size:var(--size);outline:1px solid #fff8}
+.layout {margin-top:20px;display:grid;place-items:center;height:245px;background:#eae5da;container-type:size}
 .summary,.result-info {justify-content:space-between}
 .summary {margin:18px 0 6px;gap:10px}
 .note,.panel p.note {font-size:13px;line-height:1.6;color:var(--muted)}
@@ -293,7 +281,6 @@ dialog::backdrop {background:#130e0999;backdrop-filter:blur(8px)}
   .pill:hover .i-ne,.text-link:hover .i-ne,.triptych a:hover .i-ne,.featured a:hover .i-ne {transform:translate(2px,-2px)}
   .scroll:hover svg {transform:translateY(5px)}
   .crop:hover img,.project-banner:hover img {transform:scale(1.04)}
-  .series a:hover,#swatches button:hover:after {border-color:var(--ink)}
   .project-heading nav a:hover,.footer-nav nav a:hover,.text-link:not(:disabled):hover {color:#cd632e}
 }
 @media(min-aspect-ratio:2/1) and (min-width:1200px){
@@ -336,10 +323,7 @@ dialog::backdrop {background:#130e0999;backdrop-filter:blur(8px)}
   .product-actions {gap:12px}
   .product-actions .pill {font-size:13px;min-height:50px}
   .product {gap:4%}
-  .series {gap:7px}
-  .series img {width:32px;height:32px}
-  .series a {font-size:13px;padding-right:14px}
-  .product-data dl>div,.finish {font-size:13px}
+  .product-data dl>div {font-size:13px}
   .product-data dd {max-width:70%}
   .product-data h2 {margin-top:12px}
   .product-data p {font-size:15px}
@@ -414,9 +398,6 @@ dialog::backdrop {background:#130e0999;backdrop-filter:blur(8px)}
   .footer-nav .circle {width:42px;height:42px}
   .fineprint {gap:6px;font-size:11px}
   .catalog-title,.project-heading {margin:32px 0 24px}
-  .series {gap:8px;flex:1 0 100%}
-  .series a {padding:5px 8px 5px 5px;gap:7px;font-size:12px;flex:1;justify-content:center}
-  .series img {width:28px;height:28px}
   .viewer {min-height:0;aspect-ratio:1.1}
   .zoom .circle {width:40px;height:40px;top:12px;right:12px}
   .mode {bottom:15px}
@@ -472,8 +453,6 @@ dialog::backdrop {background:#130e0999;backdrop-filter:blur(8px)}
   .intro h1 {font-size:68px}
   .featured a {gap:6px;font-size:13px}
   .paging .circle {width:40px;height:40px}
-  .series img {width:22px;height:22px}
-  .series a {font-size:11px}
   .section-head sup {display:none}
   .project-heading nav {gap:10px}
 }

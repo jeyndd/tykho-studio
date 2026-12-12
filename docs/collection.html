@@ -4,35 +4,108 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Колекція — Tykho</title>
-  <meta name="description" content="Виберіть серію, відтінок і розрахуйте кількість та ціну панелей для вашої стіни.">
+  <meta name="description" content="Порівняйте звукопоглинання та ціни трьох серій, виберіть відтінок і розрахуйте вартість панелей для вашої стіни.">
   <meta name="theme-color" content="#f7f5ef">
   <meta property="og:title" content="Колекція — Tykho">
-  <meta property="og:description" content="Виберіть серію, відтінок і розрахуйте кількість та ціну панелей для вашої стіни.">
+  <meta property="og:description" content="Порівняйте звукопоглинання та ціни трьох серій, виберіть відтінок і розрахуйте вартість панелей для вашої стіни.">
   <meta property="og:image" content="https://jeyndd.github.io/tykho-studio/assets/lounge.webp">
   <link rel="canonical" href="https://jeyndd.github.io/tykho-studio/collection.html">
   <link rel="alternate" hreflang="uk" href="https://jeyndd.github.io/tykho-studio/collection.html">
   <link rel="alternate" hreflang="en" href="https://jeyndd.github.io/tykho-studio/en/collection.html">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="compare.css">
+  <link rel="stylesheet" href="motion.css">
+  <script type="module" src="app.js?v=2"></script>
 </head>
 <body id="top" class="collection">
   <a href="#content" class="skip">До змісту</a>
   <header class="site-header wrap">
-      <a class="brand" href="./" aria-label="Tykho • Головна"><svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><path d="M0 15h4v10H0zm6-6h4v22H6zm6-6h4v34h-4zm6-3h4v40h-4zm6 7h4v26h-4zm6 5h4v16h-4zm6 3h4v10h-4z"/></svg><span>tykho</span></a>
+      <a class="brand" href="./" aria-label="Tykho • Головна"><svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><rect x="0" y="15" width="4" height="10"/><rect x="6" y="9" width="4" height="22"/><rect x="12" y="3" width="4" height="34"/><rect x="18" y="0" width="4" height="40"/><rect x="24" y="7" width="4" height="26"/><rect x="30" y="12" width="4" height="16"/><rect x="36" y="15" width="4" height="10"/></svg><span>tykho</span></a>
       <nav aria-label="Навігація"><a href="./" >Головна</a><a href="collection.html" aria-current="page">Колекція</a><a href="projects.html" >Проєкти</a><a href="./#studio" >Про студію</a></nav>
       <div class="head-actions"><div class="languages"><a hreflang="uk" href="./collection.html" lang="uk" aria-current="true">UA</a><span>/</span><a hreflang="en" lang="en" href="en/collection.html" >EN</a></div><button class="pill outline" data-open="brief">Обговорити проєкт <svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></button><button class="menu-toggle" data-open="menu" aria-label="Меню"><svg aria-hidden="true" class="ico i-burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h22M1 16h22"/></svg></button></div>
     </header>
     <dialog id="menu" aria-label="Меню">
-      <div class="menu-head"><a class="brand" href="./" aria-label="Tykho • Головна"><svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><path d="M0 15h4v10H0zm6-6h4v22H6zm6-6h4v34h-4zm6-3h4v40h-4zm6 7h4v26h-4zm6 5h4v16h-4zm6 3h4v10h-4z"/></svg><span>tykho</span></a><button class="circle close" data-close aria-label="Закрити"><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+      <div class="menu-head"><a class="brand" href="./" aria-label="Tykho • Головна"><svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><rect x="0" y="15" width="4" height="10"/><rect x="6" y="9" width="4" height="22"/><rect x="12" y="3" width="4" height="34"/><rect x="18" y="0" width="4" height="40"/><rect x="24" y="7" width="4" height="26"/><rect x="30" y="12" width="4" height="16"/><rect x="36" y="15" width="4" height="10"/></svg><span>tykho</span></a><button class="circle close" data-close aria-label="Закрити"><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
       <nav><a href="./" >Головна</a><a href="collection.html" aria-current="page">Колекція</a><a href="projects.html" >Проєкти</a><a href="./#studio" >Про студію</a></nav>
       <button class="pill" data-open="brief">Обговорити проєкт <svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
     </dialog>
   <main id="content"><div class="wrap catalog" id="materials">
-    <div class="catalog-title"><h1>Колекція<sup>(03)</sup></h1>
-      <nav class="series" aria-label="Колекція"><a href="collection.html?series=linea" data-series="0" aria-current="true"><img src="assets/linea-small.webp" alt="">Linea</a><a href="collection.html?series=onda" data-series="1" ><img src="assets/onda-small.webp" alt="">Onda</a><a href="collection.html?series=modulo" data-series="2" ><img src="assets/modulo-small.webp" alt="">Modulo</a></nav>
+    <div class="catalog-title">
+    <h1>Колекція<sup>(03)</sup></h1>
+    <nav class="steps" aria-label="Етапи підбору">
+      <a href="#materials"><span>01</span>Матеріал</a><a href="#finish"><span>02</span>Відтінок</a><a href="#estimate"><span>03</span>Розрахунок</a>
+    </nav>
+  </div>
+  <section class="comparison" aria-labelledby="compare-heading">
+    <div class="compare-head">
+      <div class="compare-label">
+        <h2 id="compare-heading">Звукопоглинання</h2>
+        <button class="help" data-open="absorption-info" aria-label="Що означають відсотки?">?</button>
+      </div>
+      <div class="bands" role="group" aria-label="Частота звуку">
+        <button data-hz="125" aria-pressed="false">Низькі<span>125 Гц</span></button><button data-hz="500" aria-pressed="true">Середні<span>500 Гц</span></button><button data-hz="2000" aria-pressed="false">Високі<span>2000 Гц</span></button>
+      </div>
     </div>
-    <section class="product">
+    <div class="samples"><a class="sample linea" data-series="0" href="collection.html?series=linea#finish" aria-current="true">
+        <div class="sample-art">
+          <img src="assets/linea-small.webp" alt="">
+          <span class="pick-icon"><svg aria-hidden="true" class="ico i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 12.5 9 18 20.5 6.5"/></svg><svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+        </div>
+        <div class="sample-title"><h3>Linea</h3><span>Дерево та фетр</span></div>
+        <div class="reading"><strong>65%</strong><svg aria-hidden="true" class="meter" viewBox="0 0 100 40" preserveAspectRatio="none" style="--amount:65%">
+    <path id="wave-linea" d="M1 18.0v4.0M3 14.3v11.4M5 11.2v17.6M7 13.0v14.1M9 10.3v19.4M11 4.4v31.1M13 5.1v29.8M15 7.1v25.8M17 3.9v32.1M19 4.3v31.5M21 10.1v19.7M23 11.3v17.3M25 10.0v20.0M27 14.3v11.4M29 17.2v5.5M31 13.4v13.2M33 12.2v15.6M35 14.4v11.1M37 10.8v18.3M39 5.9v28.3M41 7.5v25.0M43 8.1v23.8M45 4.1v31.8M47 5.1v29.7M49 10.1v19.9M51 9.4v21.3M53 8.4v23.3M55 13.2v13.6M57 14.9v10.2M59 11.2v17.6M61 12.0v16.1M63 14.6v10.9M65 10.7v18.6M67 7.5v25.0M69 10.3v19.3M71 9.8v20.3M73 5.7v28.6M75 7.6v24.9M77 11.0v18.0M79 8.3v23.3M81 7.5v24.9M83 12.0v16.0M85 11.8v16.3M87 8.3v23.3M89 10.7v18.7M91 13.1v13.8M93 9.4v21.1M95 8.6v22.8M97 12.6v14.9M99 11.4v17.2" stroke-width="1" fill="none" stroke="currentColor"/>
+    <use href="#wave-linea"/>
+  </svg></div>
+        <div class="sample-foot">
+          <span>від 1 750 ₴/м²</span>
+          <span class="pick-text"><span class="pick">Обрати</span><span class="picked">Відтінки</span><svg aria-hidden="true" class="ico i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v19M4.5 13.5 12 21l7.5-7.5"/></svg></span>
+        </div>
+      </a><a class="sample onda" data-series="1" href="collection.html?series=onda#finish" >
+        <div class="sample-art">
+          <img src="assets/onda-small.webp" alt="">
+          <span class="pick-icon"><svg aria-hidden="true" class="ico i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 12.5 9 18 20.5 6.5"/></svg><svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+        </div>
+        <div class="sample-title"><h3>Onda</h3><span>Рельєфний фетр</span></div>
+        <div class="reading"><strong>85%</strong><svg aria-hidden="true" class="meter" viewBox="0 0 100 40" preserveAspectRatio="none" style="--amount:85%">
+    <path id="wave-onda" d="M1 18.0v4.0M3 14.3v11.4M5 11.2v17.6M7 13.0v14.1M9 10.3v19.4M11 4.4v31.1M13 5.1v29.8M15 7.1v25.8M17 3.9v32.1M19 4.3v31.5M21 10.1v19.7M23 11.3v17.3M25 10.0v20.0M27 14.3v11.4M29 17.2v5.5M31 13.4v13.2M33 12.2v15.6M35 14.4v11.1M37 10.8v18.3M39 5.9v28.3M41 7.5v25.0M43 8.1v23.8M45 4.1v31.8M47 5.1v29.7M49 10.1v19.9M51 9.4v21.3M53 8.4v23.3M55 13.2v13.6M57 14.9v10.2M59 11.2v17.6M61 12.0v16.1M63 14.6v10.9M65 10.7v18.6M67 7.5v25.0M69 10.3v19.3M71 9.8v20.3M73 5.7v28.6M75 7.6v24.9M77 11.0v18.0M79 8.3v23.3M81 7.5v24.9M83 12.0v16.0M85 11.8v16.3M87 8.3v23.3M89 10.7v18.7M91 13.1v13.8M93 9.4v21.1M95 8.6v22.8M97 12.6v14.9M99 11.4v17.2" stroke-width="1" fill="none" stroke="currentColor"/>
+    <use href="#wave-onda"/>
+  </svg></div>
+        <div class="sample-foot">
+          <span>від 2 167 ₴/м²</span>
+          <span class="pick-text"><span class="pick">Обрати</span><span class="picked">Відтінки</span><svg aria-hidden="true" class="ico i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v19M4.5 13.5 12 21l7.5-7.5"/></svg></span>
+        </div>
+      </a><a class="sample modulo" data-series="2" href="collection.html?series=modulo#finish" >
+        <div class="sample-art">
+          <img src="assets/modulo-small.webp" alt="">
+          <span class="pick-icon"><svg aria-hidden="true" class="ico i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 12.5 9 18 20.5 6.5"/></svg><svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+        </div>
+        <div class="sample-title"><h3>Modulo</h3><span>Лляна тканина</span></div>
+        <div class="reading"><strong>75%</strong><svg aria-hidden="true" class="meter" viewBox="0 0 100 40" preserveAspectRatio="none" style="--amount:75%">
+    <path id="wave-modulo" d="M1 18.0v4.0M3 14.3v11.4M5 11.2v17.6M7 13.0v14.1M9 10.3v19.4M11 4.4v31.1M13 5.1v29.8M15 7.1v25.8M17 3.9v32.1M19 4.3v31.5M21 10.1v19.7M23 11.3v17.3M25 10.0v20.0M27 14.3v11.4M29 17.2v5.5M31 13.4v13.2M33 12.2v15.6M35 14.4v11.1M37 10.8v18.3M39 5.9v28.3M41 7.5v25.0M43 8.1v23.8M45 4.1v31.8M47 5.1v29.7M49 10.1v19.9M51 9.4v21.3M53 8.4v23.3M55 13.2v13.6M57 14.9v10.2M59 11.2v17.6M61 12.0v16.1M63 14.6v10.9M65 10.7v18.6M67 7.5v25.0M69 10.3v19.3M71 9.8v20.3M73 5.7v28.6M75 7.6v24.9M77 11.0v18.0M79 8.3v23.3M81 7.5v24.9M83 12.0v16.0M85 11.8v16.3M87 8.3v23.3M89 10.7v18.7M91 13.1v13.8M93 9.4v21.1M95 8.6v22.8M97 12.6v14.9M99 11.4v17.2" stroke-width="1" fill="none" stroke="currentColor"/>
+    <use href="#wave-modulo"/>
+  </svg></div>
+        <div class="sample-foot">
+          <span>від 2 667 ₴/м²</span>
+          <span class="pick-text"><span class="pick">Обрати</span><span class="picked">Відтінки</span><svg aria-hidden="true" class="ico i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v19M4.5 13.5 12 21l7.5-7.5"/></svg></span>
+        </div>
+      </a></div>
+    <p class="acoustic-note">Демонстраційні дані. Відсоток показує частку звукової енергії, яку поглинає панель на обраній частоті.</p>
+    <div class="visually-hidden" id="band-results" aria-live="polite" aria-atomic="true"></div>
+  </section>
+  <dialog id="absorption-info" class="panel" aria-labelledby="percentage-title">
+    <button class="circle close" data-close aria-label="Закрити"><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div class="eyebrow">Звукопоглинання</div>
+    <h2 id="percentage-title">Що означають відсотки?</h2>
+    <p>Для прикладу, на частоті 500 Гц панель Onda поглинає 85 зі 100 одиниць звукової енергії, що потрапляє на її поверхню. За цим числом не можна визначити, наскільки тихіше стане в кімнаті.</p>
+    <p>Перемикайте частоти, щоб порівняти матеріали для басових, середніх і високих звуків. Усі значення змодельовані для цього сайту. Лабораторних випробувань панелей не проводили.</p>
+    <a target="_blank" rel="noopener" class="text-link" href="https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx">Про звукопоглинання · ASHRAE<svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </dialog>
+    <section id="finish" aria-labelledby="product-name" tabindex="-1">
+      <div class="step-row"><div class="eyebrow">02 / Оберіть відтінок</div>
+        <a class="back-step" href="#materials">Змінити матеріал<svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a>
+      </div>
+      <div class="product">
       <div class="viewer">
         <button class="zoom" data-open="zoom" aria-label="Збільшити зображення">
           <img id="texture" src="assets/linea.webp" alt="Рейкові панелі" fetchpriority="high">
@@ -44,39 +117,53 @@
       <div class="product-data">
         <div id="product-type" class="eyebrow"></div>
         <h2 id="product-name" aria-live="polite"></h2>
+        <div class="finish"><span>Відтінок <b id="shade"></b></span>
+          <div id="swatches" role="group" aria-label="Відтінок"></div>
+        </div>
+        <div class="product-actions"><span><strong id="unit-price"></strong> / панель<span id="sqm-price"></span></span><a class="pill" href="#estimate">Розрахувати вартість<svg aria-hidden="true" class="ico i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v19M4.5 13.5 12 21l7.5-7.5"/></svg></a></div>
         <p id="product-description"></p>
         <dl>
           <div><dt>Матеріал</dt><dd id="material"></dd></div>
           <div><dt>Розмір</dt><dd id="dimensions"></dd></div>
+          <div><dt>Поглинання · демо</dt><dd><a class="back-step" href="#materials"><span id="product-rate"></span><svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a></dd></div>
         </dl>
-        <div class="finish"><span>Відтінок <b id="shade"></b></span><div id="swatches"></div></div>
-        <div class="product-actions"><span><strong id="unit-price"></strong> / шт.</span><a class="pill" href="#estimate">Розрахувати вартість<svg aria-hidden="true" class="ico i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v19M4.5 13.5 12 21l7.5-7.5"/></svg></a></div>
+      </div>
       </div>
     </section>
     <section class="estimate padded" id="estimate">
-      <div class="estimate-head"><div class="eyebrow">Калькулятор</div><h2>Ваша <em>стіна</em></h2></div>
+      <div class="estimate-head">
+        <div class="step-row"><div class="eyebrow">03 / Розрахунок</div>
+          <a class="back-step" href="#finish">Змінити відтінок<svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a>
+        </div>
+        <h2>Ваша <em>стіна</em></h2>
+        <p>Вкажіть ширину й висоту стіни, щоб побачити розкладку та вартість панелей.</p>
+      </div>
       <div class="calculator">
         <div class="inputs"><div class="fields">
           <label>Ширина, см<input type="number" id="width" min="10" max="2000" step="1" required inputmode="numeric" value="360"></label><label>Висота, см<input type="number" id="height" min="10" max="2000" step="1" required inputmode="numeric" value="260"></label>
         </div>
         <p class="error" hidden>Вкажіть цілі розміри від 10 до 2 000 см.</p>
-        <div class="layout"><div id="wall"></div></div>
+        <div class="layout" aria-hidden="true"><div id="wall"></div></div>
         <div class="summary" aria-live="polite"><span id="count"></span><strong id="total"></strong></div>
         <p class="note">Рахуємо цілі панелі вертикальними рядами. Вартість орієнтовна, без повторного використання обрізків, монтажу та доставки.</p></div>
-        <div class="result"><a href="#materials" class="result-info"><img alt="" id="chosen-img"><span><small>Ваш вибір</small><span id="chosen"></span></span><svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a>
+        <div class="result"><a href="#materials" class="result-info"><img alt="" id="chosen-img"><span><small>Змінити матеріал</small><span id="chosen"></span></span><svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a>
+        <div class="invoice" role="group" aria-label="Порівняти вартість">
+          <div class="invoice-title">Ціна для вашої стіни<span id="area"></span></div>
+          <button data-cost="0"><span class="radio"></span><span>Linea<small></small></span><span class="qty"></span><strong></strong></button><button data-cost="1"><span class="radio"></span><span>Onda<small></small></span><span class="qty"></span><strong></strong></button><button data-cost="2"><span class="radio"></span><span>Modulo<small></small></span><span class="qty"></span><strong></strong></button>
+        </div>
         <button class="pill" data-open="brief">Скласти бриф <svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
         <button class="text-link share">Скопіювати посилання<svg aria-hidden="true" class="ico i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 8h12v14H8zM5 16H3V2h12v3"/></svg></button><output class="notice" id="share-notice"></output></div>
       </div>
     </section>
   </div>
   <dialog id="zoom" aria-label="Збільшене зображення"><button class="circle close" data-close aria-label="Закрити"><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg></button><img alt=""></dialog>
-  <script type="application/json" id="panel-data">[{"id":"linea","name":"Linea","room":"lounge","width":60,"height":280,"depth":22,"type":"Рейкові панелі","material":"Шпон горіха й акустичний фетр","finishes":[["walnut","Горіх",3180],["oak","Світлий дуб",2940],["ash","Чорний ясен",3360]],"description":"Тонкі рейки зі шпону задають ритм стіні. Між ними відкривається шар щільного фетру, що поглинає частину звуку.","alt":"Горіхові рейки, помаранчеве крісло та хромований торшер у вітальні","project":"Квартира на Подолі","location":"Київ","kind":"Житловий простір","area":"12","year":2026,"task":"У вітальні з високою стелею та дубовою підлогою музика довго відлунювала після кожної паузи.","solution":"Ми закрили стіну за кріслом рейками Linea на чорному фетрі. Біля вікна залишили місце для штори, а крок рейок підібрали під ширину паркетної дошки."},{"id":"onda","name":"Onda","room":"cafe","width":60,"height":120,"depth":45,"type":"Фетрові панелі","material":"Формований ПЕТ-фетр","finishes":[["olive","Олива",1620],["clay","Теракота",1620],["graphite","Графіт",1560]],"description":"Глибокі хвилі з формованого фетру м’яко розсіюють світло. Рельєфна поверхня допомагає приглушити гул голосів у відкритих просторах.","alt":"Оливкові хвилі фетру за столиком кав’ярні біля вікна","project":"Кав’ярня Misto","location":"Львів","kind":"Кав’ярня","area":"18","year":2025,"task":"У вузькій залі з кам’яною підлогою розмови за сусідніми столиками зливалися в один гул.","solution":"Уздовж спільної лави ми розмістили рельєфні панелі Onda. М’яка поверхня за спинами гостей поглинає частину відбитого звуку, а оливковий фетр продовжує лінію шкіряної оббивки."},{"id":"modulo","name":"Modulo","room":"atelier","width":80,"height":60,"depth":40,"type":"Текстильні панелі","material":"Лляна тканина та волокниста основа","finishes":[["sand","Пісок",1280],["pearl","Перлина",1280],["cocoa","Какао",1390]],"description":"Об’ємні модулі в лляній оббивці можна комбінувати на стіні. Волокниста основа за тканиною пом’якшує відлуння під час розмов і відеодзвінків.","alt":"Світлі лляні модулі на стіні кабінету за дерев’яним столом","project":"Кабінет архітектора","location":"Одеса","kind":"Робочий простір","area":"8","year":2025,"task":"За робочим столом біля великого вікна добре чути, як власний голос повертається від стіни під час відеодзвінків.","solution":"Ми зібрали композицію з текстильних модулів на рівні робочого місця. Зміщені стики підкреслюють малюнок сонячних тіней, а теплий льон урівноважує темний дуб столу."}]</script></main>
+  <script type="application/json" id="panel-data">[{"id":"linea","name":"Linea","room":"lounge","width":60,"height":280,"depth":22,"surface":"Дерево та фетр","absorption":{"125":20,"500":65,"2000":75},"type":"Рейкові панелі","material":"Шпон горіха й акустичний фетр","finishes":[["walnut","Горіх",3180],["oak","Світлий дуб",2940],["ash","Чорний ясен",3360]],"description":"Тонкі рейки зі шпону задають ритм стіні. Між ними відкривається шар щільного фетру, що поглинає частину звуку.","alt":"Горіхові рейки, помаранчеве крісло та хромований торшер у вітальні","project":"Квартира на Подолі","location":"Київ","kind":"Житловий простір","area":"12","year":2026,"task":"У вітальні з високою стелею та дубовою підлогою музика довго відлунювала після кожної паузи.","solution":"Ми закрили стіну за кріслом рейками Linea на чорному фетрі. Біля вікна залишили місце для штори, а крок рейок підібрали під ширину паркетної дошки."},{"id":"onda","name":"Onda","room":"cafe","width":60,"height":120,"depth":45,"surface":"Рельєфний фетр","absorption":{"125":35,"500":85,"2000":90},"type":"Фетрові панелі","material":"Формований ПЕТ-фетр","finishes":[["olive","Олива",1620],["clay","Теракота",1620],["graphite","Графіт",1560]],"description":"Глибокі хвилі з формованого фетру м’яко розсіюють світло. Рельєфна поверхня допомагає приглушити гул голосів у відкритих просторах.","alt":"Оливкові хвилі фетру за столиком кав’ярні біля вікна","project":"Кав’ярня Misto","location":"Львів","kind":"Кав’ярня","area":"18","year":2025,"task":"У вузькій залі з кам’яною підлогою розмови за сусідніми столиками зливалися в один гул.","solution":"Уздовж спільної лави ми розмістили рельєфні панелі Onda. М’яка поверхня за спинами гостей поглинає частину відбитого звуку, а оливковий фетр продовжує лінію шкіряної оббивки."},{"id":"modulo","name":"Modulo","room":"atelier","width":80,"height":60,"depth":40,"surface":"Лляна тканина","absorption":{"125":30,"500":75,"2000":95},"type":"Текстильні панелі","material":"Лляна тканина та волокниста основа","finishes":[["sand","Пісок",1280],["pearl","Перлина",1280],["cocoa","Какао",1390]],"description":"Об’ємні модулі в лляній оббивці можна комбінувати на стіні. Волокниста основа за тканиною пом’якшує відлуння під час розмов і відеодзвінків.","alt":"Світлі лляні модулі на стіні кабінету за дерев’яним столом","project":"Кабінет архітектора","location":"Одеса","kind":"Робочий простір","area":"8","year":2025,"task":"За робочим столом біля великого вікна добре чути, як власний голос повертається від стіни під час відеодзвінків.","solution":"Ми зібрали композицію з текстильних модулів на рівні робочого місця. Зміщені стики підкреслюють малюнок сонячних тіней, а теплий льон урівноважує темний дуб столу."}]</script></main>
   <footer><div class="wrap">
       <div class="footer-cta">
         <h2>Знайдемо вашу <em>тишу?</em></h2>
         <button class="pill" data-open="brief">Обговорити проєкт <svg aria-hidden="true" class="ico i-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
       </div>
-      <div class="footer-nav"><a class="brand" href="./" aria-label="Tykho • Головна"><svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><path d="M0 15h4v10H0zm6-6h4v22H6zm6-6h4v34h-4zm6-3h4v40h-4zm6 7h4v26h-4zm6 5h4v16h-4zm6 3h4v10h-4z"/></svg><span>tykho</span></a><nav><a href="./" >Головна</a><a href="collection.html" aria-current="page">Колекція</a><a href="projects.html" >Проєкти</a><a href="./#studio" >Про студію</a></nav><a class="circle" href="#top" aria-label="Нагору"><svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a></div>
+      <div class="footer-nav"><a class="brand" href="./" aria-label="Tykho • Головна"><svg aria-hidden="true" class="mark" viewBox="0 0 40 40" fill="currentColor"><rect x="0" y="15" width="4" height="10"/><rect x="6" y="9" width="4" height="22"/><rect x="12" y="3" width="4" height="34"/><rect x="18" y="0" width="4" height="40"/><rect x="24" y="7" width="4" height="26"/><rect x="30" y="12" width="4" height="16"/><rect x="36" y="15" width="4" height="10"/></svg><span>tykho</span></a><nav><a href="./" >Головна</a><a href="collection.html" aria-current="page">Колекція</a><a href="projects.html" >Проєкти</a><a href="./#studio" >Про студію</a></nav><a class="circle" href="#top" aria-label="Нагору"><svg aria-hidden="true" class="ico i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V3M4.5 10.5 12 3l7.5 7.5"/></svg></a></div>
       <div class="fineprint"><span>© Tykho Studio 2026</span><span>Демонстраційний сайт · Інтер’єри та ціни є умовними</span></div>
     </div></footer>
   <dialog id="sound" class="panel" aria-labelledby="sound-title">

@@ -1,5 +1,6 @@
 import {setupSound} from './sound.js';
-import {setupCollection} from './collection.js';
+import {setupCollection} from './collection.js?v=2';
+import {setupMotion, revealSlats} from './motion.js';
 
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
@@ -33,6 +34,7 @@ window.addEventListener('hashchange',syncLanguages);
 setupSound(t);
 if($('.hero')) gallery();
 if($('.catalog')) setupCollection({$, $$, t, copy, syncLanguages, setQuote: value=>{quote=value}});
+setupMotion();
 
 function gallery(){
   const scenes=$$('.scene');
@@ -45,6 +47,7 @@ function gallery(){
   }
   function slide(delta) {
     toggle(false);
+    revealSlats(scenes[index],delta);
     index=(index+delta+scenes.length)%scenes.length;
     scenes.forEach((img,i)=>{
       img.classList.toggle('current',i===index);
