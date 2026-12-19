@@ -24,6 +24,23 @@ function render(lang) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // GA4 page views only. Each load has a fresh ID, with no storage or cross-page tracking.
+    document.addEventListener('DOMContentLoaded', () => {
+      if (location.hostname !== 'jeyndd.github.io' || self !== top || navigator.webdriver) return;
+      const now = Date.now();
+      const hit = new URLSearchParams({
+        v: '2', tid: 'G-53MXTPS1VC', en: 'page_view', npa: '1',
+        cid: crypto.getRandomValues(new Uint32Array(2)).join('.'),
+        sid: Math.floor(now / 1000), _p: now,
+        dl: location.origin + location.pathname, dt: document.title
+      });
+      fetch('https://www.google-analytics.com/g/collect?' + hit, {
+        method: 'POST', mode: 'no-cors', credentials: 'omit',
+        referrerPolicy: 'no-referrer', keepalive: true, priority: 'low'
+      }).catch(() => {});
+    }, {once: true});
+  </script>
   <title>${titles[i]} — Tykho</title>
   <meta name="description" content="${descriptions[i]}">
   <meta name="theme-color" content="${i?'#f7f5ef':'#21160f'}">
